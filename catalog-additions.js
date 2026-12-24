@@ -300,6 +300,102 @@ const CATALOG_ADDITIONS = [
 
 
 /* =========================================================
+   LOC AN — TWO SOLD ARCHIVE RECORDS (2026-12-24)
+   - StockX-verified SKU, release date, retail, and colorway.
+   - Status is SOLD from first render, never added to active displays.
+   - Owner did not provide size or condition; leave them unrecorded.
+   - Images are local transparent PNG cutouts from the owner's screenshots.
+   - No duplicate append if the records already exist in data.js.
+   - Does not modify other pairs, homepage styling, Museum, Globe,
+     Timeline, Room, or approved archive stories.
+========================================================= */
+(() => {
+  'use strict';
+  if (typeof sneakers === 'undefined' || !Array.isArray(sneakers)) return;
+  const formerlyOwned = [
+    {
+      schemaVersion: 2,
+      id: 'nike-air-force-1-low-travis-scott-rockstar-gta6-white-fire-pink-2026',
+      brand: 'Nike',
+      title: {
+        vi: 'Nike Air Force 1 Low Travis Scott x Rockstar Games GTA 6 "White Fire Pink"',
+        en: 'Nike Air Force 1 Low Travis Scott x Rockstar Games GTA 6 "White Fire Pink"'
+      },
+      subtitle: {
+        vi: 'Travis Scott x Rockstar Games — GTA VI (2026)',
+        en: 'Travis Scott x Rockstar Games — GTA VI (2026)'
+      },
+      sku: 'JJ7602-100',
+      colorway: 'White/White/White/Fire Pink',
+      retail: { amount: 130, currency: 'USD' },
+      releaseDate: '2026-11-21',
+      edition: 'COLLAB',
+      condition: '', // Not supplied by the owner: do not assume Deadstock or Used.
+      size: '',      // Not supplied by the owner: do not invent an owner's size.
+      collectionStatus: 'sold',
+      archiveFit: true,
+      image: "pictures/nike_af1_travis_scott_gta6_white_fire_pink_2026.png",
+      images: ["pictures/nike_af1_travis_scott_gta6_white_fire_pink_2026.png"],
+      sourceUrl: 'https://stockx.com/nike-air-force-1-low-travis-scott-x-rockstar-games-gta-6-white-fire-pink',
+      story: {
+        vi: `<p><b>Nike Air Force 1 Low Travis Scott x Rockstar Games GTA 6 "White Fire Pink"</b> là phiên bản hợp tác năm 2026 giữa Nike, Travis Scott và Rockstar Games, đưa những hình ảnh nhận diện của Grand Theft Auto VI lên phom Air Force 1 Low cổ điển. Bản phối sử dụng bề mặt da trắng bóng cùng những điểm nhấn Fire Pink tạo nên sự tương phản nhẹ nhàng nhưng dễ nhận biết.</p>
+<p>Phía ngoài giày có <b>Swoosh đảo chiều</b> gắn với ngôn ngữ thiết kế của Travis Scott. Nhãn lưỡi gà mang họa tiết GTA VI sắc hồng và tím; phần thân đế có chữ GTA, trong khi chi tiết sáu ngôi sao tiếp tục kết nối giày với thế giới trò chơi. Phần band trang trí ôm mũi giày là chi tiết thị giác khác biệt của phiên bản này.</p>
+<p>Thông tin sản phẩm tham chiếu StockX: <b>SKU JJ7602-100</b>, phối màu White/White/White/Fire Pink, ra mắt ngày 21/11/2026 và giá retail <b>130 USD</b>. Đôi giày được lưu tại mục <b>Formerly in Collection</b> theo trạng thái chủ sở hữu cung cấp. Kích cỡ và tình trạng khi sở hữu chưa được xác nhận, nên hồ sơ không tự suy đoán.</p>`,
+        en: `<p><b>Nike Air Force 1 Low Travis Scott x Rockstar Games GTA 6 "White Fire Pink"</b> is a 2026 Nike, Travis Scott and Rockstar Games collaboration, bringing Grand Theft Auto VI references to the classic low-top Air Force 1. Glossy white patent-finish leather forms the base, while Fire Pink supplies restrained contrasting accents.</p>
+<p>A <b>reversed lateral Swoosh</b> draws on Travis Scott's recognizable design language. The GTA VI tongue branding uses pink and purple highlights, while GTA lettering on the midsole, a six-star graphic and the distinctive forefoot band carry the game-themed details across the shoe.</p>
+<p>Reference specifications from StockX: <b>JJ7602-100</b>, White/White/White/Fire Pink, released November 21, 2026, retail <b>$130 USD</b>. The pair is archived as <b>Formerly in Collection</b> per the owner's instruction. The owner's size and wear condition were not supplied and are therefore deliberately left unspecified.</p>`
+      }
+    },
+    {
+      schemaVersion: 2,
+      id: 'jordan-4-retro-og-bred-2026',
+      brand: 'Jordan',
+      title: {
+        vi: 'Jordan 4 Retro OG "Bred" (2026)',
+        en: 'Jordan 4 Retro OG "Bred" (2026)'
+      },
+      subtitle: {
+        vi: 'Black Cement / Bred — OG Retro (2026)',
+        en: 'Black Cement / Bred — OG Retro (2026)'
+      },
+      sku: 'IX8180-001',
+      colorway: 'Black/Cement Grey/Summit White/Fire Red',
+      retail: { amount: 230, currency: 'USD' },
+      releaseDate: '2026-11-27',
+      edition: 'GR',
+      condition: '', // Owner condition not given.
+      size: '',      // Owner size not given.
+      collectionStatus: 'sold',
+      archiveFit: true,
+      image: "pictures/jordan_4_retro_og_bred_2026.png",
+      images: ["pictures/jordan_4_retro_og_bred_2026.png"],
+      sourceUrl: 'https://stockx.com/air-jordan-4-retro-og-bred-2026',
+      story: {
+        vi: `<p><b>Jordan 4 Retro OG "Bred" (2026)</b> đưa trở lại một trong những phối màu có ảnh hưởng sâu rộng nhất của Air Jordan 4. Thiết kế bắt nguồn từ năm 1989, gắn với thời kỳ Michael Jordan thi đấu cho Chicago Bulls, nổi bật với nền đen, những chi tiết Cement Grey và sắc đỏ Fire Red mạnh mẽ.</p>
+<p>Phiên bản Retro 2026 nhấn mạnh tỷ lệ và hình dáng gần với thiết kế nguyên bản. Hệ lưới ở hai bên thân giày, cánh giữ dây, bộ đệm <b>Air</b> lộ ở gót và nhãn <b>Nike Air</b> phía sau tiếp tục là những chi tiết nhận diện quan trọng. Khác với bản <i>Bred Reimagined</i> 2024, đây là đợt phát hành OG Retro 2026 và có SKU riêng.</p>
+<p>Thông tin tham chiếu StockX: <b>IX8180-001</b>, Black/Cement Grey/Summit White/Fire Red, phát hành ngày 27/11/2026, giá retail hiển thị trong bảng Product Details là <b>230 USD</b>. Đôi 2026 được lưu trong <b>Formerly in Collection</b>; không được gộp với bản Jordan 4 "Black Cement" 1999 đã có trong hồ sơ. Kích cỡ và tình trạng thực tế chưa được chủ sở hữu cung cấp.</p>`,
+        en: `<p><b>Jordan 4 Retro OG "Bred" (2026)</b> revisits one of the defining Air Jordan 4 colorways, rooted in the 1989 original and closely associated with Michael Jordan's Chicago Bulls years. A black upper is set against Cement Grey details, Summit White and Fire Red accents.</p>
+<p>The 2026 OG Retro focuses on an original-inspired shape, retaining the model's side mesh, molded lace wings, visible <b>Air</b> cushioning and rear <b>Nike Air</b> branding. It is a distinct 2026 release with its own style code, not the 2024 leather-based <i>Bred Reimagined</i> edition.</p>
+<p>StockX reference specifications: <b>IX8180-001</b>, Black/Cement Grey/Summit White/Fire Red, released November 27, 2026, and <b>$230 USD</b> retail as listed in the Product Details table. The 2026 pair is archived as <b>Formerly in Collection</b> without modifying the separately catalogued 1999 Air Jordan 4 "Black Cement." The owner's size and wear condition have not yet been provided.</p>`
+      }
+    }
+  ];
+
+  for (const item of formerlyOwned) {
+    const existing = sneakers.find(pair => pair &&
+      (pair.id === item.id || String(pair.sku || '').toUpperCase() === item.sku));
+    if (existing) {
+      // If these exact SKU records were added earlier, ensure their archive status.
+      existing.collectionStatus = 'sold';
+      existing.archiveFit = true;
+      continue;
+    }
+    sneakers.push(item);
+  }
+})();
+
+
+/* =========================================================
    DO NOT EDIT BELOW
 ========================================================= */
 
