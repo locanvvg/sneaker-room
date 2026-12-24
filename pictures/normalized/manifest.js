@@ -176,6 +176,10 @@ window.CATALOG_NORMALIZED_IMAGE_MAP = Object.freeze({
     "grid": "pictures/normalized/v6/grid/jordan5_bronze.png",
     "view3d": "pictures/normalized/v6/jordan5_bronze.png"
   },
+  "pictures/jordan_4_retro_og_bred_2026.png": {
+    "grid": "pictures/normalized/v6/grid/jordan_4_retro_og_bred_2026.png",
+    "view3d": "pictures/normalized/v6/jordan_4_retro_og_bred_2026.png"
+  },
   "pictures/kiger_ow.png": {
     "grid": "pictures/normalized/v6/grid/kiger_ow.png",
     "view3d": "pictures/normalized/v6/kiger_ow.png"
@@ -187,6 +191,10 @@ window.CATALOG_NORMALIZED_IMAGE_MAP = Object.freeze({
   "pictures/nb_levis.png": {
     "grid": "pictures/normalized/v6/grid/nb_levis.png",
     "view3d": "pictures/normalized/v6/nb_levis.png"
+  },
+  "pictures/nike_af1_travis_scott_gta6_white_fire_pink_2026.png": {
+    "grid": "pictures/normalized/v6/grid/nike_af1_travis_scott_gta6_white_fire_pink_2026.png",
+    "view3d": "pictures/normalized/v6/nike_af1_travis_scott_gta6_white_fire_pink_2026.png"
   },
   "pictures/nike_fog_1.png": {
     "grid": "pictures/normalized/v6/grid/nike_fog_1.png",
